@@ -148,6 +148,13 @@ rate-control modes, threading options, and bit depths.
 Please run at least the smoke tests and the relevant `TestBench` primitives
 locally before submitting a change.
 
+`ReconOutputTest` checks deferred reconstruction output. Its validation tests
+cover missing B-frame coverage, conflicting options and failure diagnostics:
+
+```sh
+python3 source/test/reconoutput-test.py build/linux/test/ReconOutputTest
+```
+
 ## Coding style
 
 The house style is:

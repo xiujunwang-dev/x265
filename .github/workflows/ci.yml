@@ -433,6 +433,7 @@ jobs:
           ./x265 --version
           echo "--- Unit tests ---"
           ./test/TestBench
+          python3 ../../source/test/reconoutput-test.py ./test/ReconOutputTest
 
       # ── 10-bit ─────────────────────────────────────────────────────────────
       - name: Build 10-bit
@@ -717,6 +718,7 @@ jobs:
           ./x265 --version
           echo "--- Unit tests ---"
           ./test/TestBench
+          python3 ../../source/test/reconoutput-test.py ./test/ReconOutputTest
 
       # ── 10-bit ─────────────────────────────────────────────────────────────
       - name: Build 10-bit
@@ -1148,6 +1150,7 @@ jobs:
           & "build\8bit\${{ matrix.config }}\x265.exe" --version
           Write-Host "--- Unit tests ---"
           & "build\8bit\test\${{ matrix.config }}\TestBench.exe"
+          python source/test/reconoutput-test.py "build\8bit\test\${{ matrix.config }}\ReconOutputTest.exe"
 
       # ── 10-bit ─────────────────────────────────────────────────────────────
       - name: Build 10-bit
