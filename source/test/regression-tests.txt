@@ -238,3 +238,9 @@ FourPeople_1280x720_60.y4m,--preset medium --hrd --aud --repeat-headers --keyint
 
 #prepulldown-fps tests
 big_buck_bunny_360p24.y4m,--preset medium --hrd --fps 60000/1001 --prepulldown-fps 24000/1001 --keyint 60 --bitrate 800 --vbv-maxrate 1200 --vbv-bufsize 1500
+
+# Intra transform-skip candidate reuse
+big_buck_bunny_360p24.y4m,--preset slow --keyint 1 --tskip --rdoq-level 0
+washdc_422_ntsc.y4m,--preset slow --keyint 1 --tskip --rdoq-level 2
+old_town_cross_444_720p50.y4m,--preset slow --keyint 1 --tskip --ssim-rd --psy-rd 0
+RaceHorses_416x240_30_10bit.yuv,--preset slow --keyint 1 --tskip --nr-intra 300
